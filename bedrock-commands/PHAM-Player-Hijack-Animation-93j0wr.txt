@@ -83,7 +83,7 @@ H1: Generating Stop Expression
 
 [img](https://raw.githubusercontent.com/Azizanzz0/Image/refs/heads/main/Tak%20berjudul55_20260907220502.jpg|https://azizanzz0.github.io/Image/Websife.html)
 
-[link][SEE (Stop Expression Editor)](https://azizanzz0.github.io/Image/Websife.html)
+[link][PAS (Player Animation Studio)](https://azizanzz0.github.io/Image/Websife.html)
 
 TEXT: serves as a 3D animation and posing tool for a block based character model. Its primary purpose is to help users visually create animations and automatically generate the complex mathematical code needed for custom game setups. The application features a split interface with an animation configuration panel on the left and a 3D viewport on the right.[[br]]
 
